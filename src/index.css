@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-brand-primary: #0B1F42;
+  --color-brand-secondary: #FF6A00;
+  --color-brand-bg-light: #F8FAFC;
+  --color-brand-dark: #071124;
+}
+
+@utility glass-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@utility glass-card-light {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(11, 31, 66, 0.05);
+}
+
+@utility text-gradient-orange {
+  background: linear-gradient(135deg, #FF8C00 0%, #FF6A00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility bg-gradient-brand {
+  background: linear-gradient(135deg, #0B1F42 0%, #071124 100%);
+}
+
+@utility bg-gradient-orange {
+  background: linear-gradient(135deg, #FF8C00 0%, #FF6A00 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
